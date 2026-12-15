@@ -1,6 +1,6 @@
 # CineVibe — Backend API
 
-Backend of a movie discovery web app built as a **team project during the NIX Solutions internship**.
+Backend of a movie discovery web app built as a **team project during a university practicum at NIX Solutions**.
 
 CineVibe helps users find films by mood, run a "movie roulette" for decision fatigue, and manage personal watchlists with a "time left" tracker. This repository contains the ASP.NET Core Web API that powers the frontend.
 
